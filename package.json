@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "dev": "postcss ./src/input.css -o ./dist/output.css --watch",
+    "build": "postcss ./src/input.css -o ./dist/output.css"
+  },
+  "name": "fb_clone",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
